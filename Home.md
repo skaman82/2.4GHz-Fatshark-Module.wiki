@@ -37,3 +37,8 @@ In this Wiki I will document the build of this module. Please be advised I am no
 • 1x SMA PCB connector (11mm will be to short for SOME Antennas, better order a 14mm one: https://t1p.de/dt3f)<br>
 • 1x S-RX28 2.4 RX module (https://t1p.de/0dod)<br>
 • 1x PCB <br>
+
+
+Est. material cost for JUST ONE module is about 70$ incl. shipping. Shipping is actually about 45% of the whole sum and you have much more components than needed.<br><br>
+Est. material cost for FIVE modules: about 30$ each. What you do with the other four is up to you :)
+Building this requires very good soldering skills and about 2-3 hours of work.
