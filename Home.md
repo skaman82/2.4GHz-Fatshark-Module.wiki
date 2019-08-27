@@ -15,6 +15,7 @@ In this Wiki I will document the build of this module. Please be advised I am no
 • Side cutter<br>
 • TinyUSB flashing tool (https://t1p.de/rhbn)<br>
 • FTDI tool<br>
+• Multimeter<br>
 
 
 **List of materials**<br>
