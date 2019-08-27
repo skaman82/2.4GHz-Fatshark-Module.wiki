@@ -25,7 +25,7 @@ In this Wiki I will document the build of this module. Please be advised I am no
 • 1x 470R 0603 resistor<br>
 • 5x 100nF 0603 capacitor<br>
 • 1x 470uF tant capacitor D477 6.3V (https://t1p.de/mvhr)<br>
-• 1x ATmega644PA (https://t1p.de/kofp)<br>
+• 1x ATmega644PA-AU (https://t1p.de/kofp)<br>
 • 1x TS5A3359DCUR analog switch (https://t1p.de/3eyz)<br>
 • 1x 20MHz resonator CSTCE20M0V53-RO (https://t1p.de/sma4)<br>
 • 1x 5-way tact button (https://t1p.de/e07p)<br>
