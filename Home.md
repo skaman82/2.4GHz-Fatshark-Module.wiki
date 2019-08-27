@@ -35,7 +35,7 @@ In this Wiki I will document the build of this module. Please be advised I am no
 • 1x Micro JST SH 1mm 6pin connector (https://t1p.de/sl1k)<br>
 • 1x DET402-G-1 SMD buzzer (https://t1p.de/ez73)<br>
 • 1x OLED Display <select the "black board white" version: https://t1p.de/07l1)<br>
-• 1x SMA PCB connector (11mm will be to short for SOME Antennas, better order a 14mm one: https://t1p.de/dt3f)<br>
+• 1x SMA PCB connector (11mm will be a bit short for SOME antennas, better order a 14.7mm one: https://t1p.de/dt3f)<br>
 • 1x S-RX28 2.4 RX module (https://t1p.de/0dod)<br>
 • 1x PCB <br>
 
