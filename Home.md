@@ -18,7 +18,7 @@ In this Wiki I will document the build of this module. Please be advised I am no
 
 
 **List of materials**<br>
-• 5x 1K 0603 resistor<br>
+• 6x 1K 0603 resistor<br>
 • 1x 100K 0603 resistor<br>
 • 1x 10K 0603 resistor<br>
 • 1x 75R 0603 resistor<br>
