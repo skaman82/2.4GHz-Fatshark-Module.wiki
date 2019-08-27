@@ -10,7 +10,7 @@ In this Wiki I will document the build of this module. Please be advised I am no
 • Flux (I prefer this one: https://t1p.de/t6w0)<br>
 • Desoldering pump<br>
 • Hotair soldering station (https://t1p.de/jkao) or reflow oven<br>
-• Soldering microscope, optional but this one helping me a lot: (https://t1p.de/xw90)<br>
+• Soldering microscope, optional but this one is helping me a lot: (https://t1p.de/xw90)<br>
 • Capton tape<br>
 • Side cutter<br>
 • TinyUSB flashing tool (https://t1p.de/rhbn)<br>
