@@ -45,4 +45,4 @@ In this Wiki I will document the build of this module. Please be advised I am no
 Est. material cost for JUST ONE module is about 70$ incl. shipping. Shipping is actually about 45% of the whole sum and you have much more components than needed.<br><br>
 Est. material cost for FIVE modules: about 30$ each. What you do with the other four is up to you :)
 <br><br>
-Building this requires very good soldering skills and about 2-3 hours of work.
+Building this requires very good soldering skills and about 2 hours of work for a single module.
