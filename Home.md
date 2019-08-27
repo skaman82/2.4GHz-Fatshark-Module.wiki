@@ -12,7 +12,7 @@ In this Wiki I will document the build of this module. Please be advised I am no
 • Hotair soldering station (https://t1p.de/jkao) or reflow oven<br>
 • Soldering microscope, optional but this one helping me a lot: (https://t1p.de/xw90)<br>
 • Capton tape<br>
-• TinyUSB flashing tool plus USB cable<br>
+• TinyUSB flashing tool (https://t1p.de/rhbn)<br>
 
 
 **List of materials**<br>
@@ -36,4 +36,3 @@ In this Wiki I will document the build of this module. Please be advised I am no
 • 1x SMA PCB connector (11mm will be to short for SOME Antennas, better order a 14mm one: https://t1p.de/dt3f)<br>
 • 1x S-RX28 2.4 RX module (https://t1p.de/0dod)<br>
 • 1x PCB <br>
-
