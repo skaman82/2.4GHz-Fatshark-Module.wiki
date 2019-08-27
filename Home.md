@@ -20,6 +20,7 @@ In this Wiki I will document the build of this module. Please be advised I am no
 • 1x 100K 0603 resistor<br>
 • 1x 10K 0603 resistor<br>
 • 1x 75R 0603 resistor<br>
+• 1x 0R 0603 resistor or just a solder bridge<br>
 • 1x 330R 0603 resistor<br>
 • 1x 470R 0603 resistor<br>
 • 5x 100nF 0603 capacitor<br>
