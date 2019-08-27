@@ -14,7 +14,7 @@ In this Wiki I will document the build of this module. Please be advised I am no
 • Capton tape<br>
 • Side cutter<br>
 • TinyUSB flashing tool (https://t1p.de/rhbn)<br>
-• FTDI flashing tool<br>
+• FTDI tool<br>
 
 
 **List of materials**<br>
