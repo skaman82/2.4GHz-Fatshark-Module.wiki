@@ -1,3 +1,4 @@
+![](https://raw.githubusercontent.com/skaman82/2.4GHz-Fatshark-Module/development/wiki/cover.jpg)
 I created this module to fly my 2.4 wings casually without the need to set up the bulky 2.4 ground station. The range is absolutely plenty - up to 8km with just a pair of CPL Singularity antennas, even more with a patch. This is not meant to be a replacement for a good ground station for real LR flights.
 
 In this Wiki I will document the build of this module. Please be advised I am not responsible for any screw ups or errors. You doing this at you own risk. **Always check you work before plugging the module in your goggles - otherwise you risk to damage them.**
